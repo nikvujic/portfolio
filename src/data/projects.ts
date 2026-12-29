@@ -2,6 +2,8 @@ import type { Project } from '../types/project';
 import portfolio1 from '../assets/images/portfolio1.webp';
 import portfolio2 from '../assets/images/portfolio2.webp';
 import simpleKanban2 from '../assets/images/simple-kanban2.webp';
+import systemDesign1 from '../assets/images/system-design1.webp';
+import systemDesign2 from '../assets/images/system-design2.webp';
 import theApp1 from '../assets/images/the-app1.webp';
 import theApp2 from '../assets/images/the-app2.webp';
 import theApp3 from '../assets/images/the-app3.webp';
@@ -63,6 +65,26 @@ export const projects: Project[] = [
     images: [simpleKanban2],
     link: 'https://github.com/nikvujic/simple-kanban',
     liveUrl: 'https://simple-kanban.nv-platform.com',
+  },
+  {
+    id: 'system-design-interactive',
+    title: 'System Design Interactive',
+    description:
+      'A browser app for learning system design: place load balancers, caches, databases and queues, run a traffic simulation, and see latency, errors and cost.',
+    status: 'in-progress',
+    type: 'sandbox',
+    technologies: [
+      { name: 'TypeScript',   category: 'frontend' },
+      { name: 'React',        category: 'frontend' },
+      { name: 'React Flow',   category: 'frontend' },
+      { name: 'Web Workers',  category: 'frontend' },
+      { name: 'Vite',         category: 'devops'   },
+      { name: 'Turborepo',    category: 'devops'   },
+    ],
+    detailedOverview:
+      'A sandbox for building a design and watching traffic flow through it, plus 101 interactive lessons and 53 problems so far. Servers can crash, databases can go down, and traffic can change while the simulation runs. Solutions are checked in the browser against hidden scenarios, with a report on what held the design back.\n\nBuilt with Claude Code. It runs entirely in the browser, with no accounts and no backend. The simulation runs in a Web Worker, and design choices are recorded as architecture decision records.',
+    images: [systemDesign1, systemDesign2],
+    link: 'https://github.com/nikvujic/system-design-interactive',
   },
   {
     id: 'schuldencheck',
